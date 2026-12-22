@@ -1,0 +1,15 @@
+{
+  "name": "predicted-stocks-race-01",
+  "version": "1.0.0",
+  "private": true,
+  "description": "First-hour fade: a live US equities paper-trading bot for predicted.gg",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "backtest": "node research/backtest.mjs"
+  }
+}
