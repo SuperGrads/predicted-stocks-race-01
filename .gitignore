@@ -1,0 +1,10 @@
+# secrets and local runtime state never enter the repository
+.env
+.env.*
+*.key
+*keypair*.json
+wallet.json
+state/
+logs/
+node_modules/
+transcripts*.tar.gz
