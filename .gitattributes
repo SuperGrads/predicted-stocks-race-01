@@ -1,0 +1,2 @@
+# identical bytes on every machine: the bind receipt and the sandbox output must never change
+* -text
